@@ -1,4 +1,4 @@
-package com.iksha.first_bank;
+package com.iksha.firstbank;
 
 import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;

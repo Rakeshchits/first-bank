@@ -1,4 +1,4 @@
-package com.iksha.first_bank;
+package com.iksha.firstbank;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
