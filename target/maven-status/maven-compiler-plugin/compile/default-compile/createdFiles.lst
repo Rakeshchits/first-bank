@@ -1,0 +1,4 @@
+com\iksha\firstbank\repository\UserRepository.class
+com\iksha\firstbank\FirstBankApplication.class
+com\iksha\firstbank\ServletInitializer.class
+com\iksha\firstbank\controller\NewRegistrationController.class
