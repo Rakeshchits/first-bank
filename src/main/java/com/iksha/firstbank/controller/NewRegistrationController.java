@@ -28,6 +28,7 @@ public class NewRegistrationController {
 
     @PostMapping("/add")
     public ResponseEntity<String> addUser(@Valid @RequestBody User user) {
+        System.out.println("entering add method");
         userRepository.save(user);
         return ResponseEntity.ok("User added successfully!");
     }
