@@ -30,6 +30,7 @@ public class NewRegistrationController {
     public ResponseEntity<String> addUser(@Valid @RequestBody User user) {
         System.out.println("entering add method");
         userRepository.save(user);
+        System.out.println("successfully added user");
         return ResponseEntity.ok("User added successfully!");
     }
 
